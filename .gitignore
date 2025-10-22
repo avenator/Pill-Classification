@@ -1,0 +1,31 @@
+# Большие файлы датасета (загружаются отдельно)
+ogyeiv2.zip
+*.zip
+*.tar.gz
+*.rar
+
+# Модели
+*.pt
+*.pth
+*.pkl
+
+# Временные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
